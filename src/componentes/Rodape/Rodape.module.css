@@ -1,0 +1,13 @@
+.rodape{
+    background-color: #4B0082;
+    text-align: center;
+    padding: 10px 0;
+    font-size: var(--font-size-small);
+    color: #F2F0F7;
+    font-family: "Zalando Sans SemiExpanded", sans-serif;
+    width: 100%;
+}
+
+.rodape *{
+    background-color: inherit;
+}

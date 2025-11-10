@@ -1,0 +1,70 @@
+.cor{
+    background-color: #F2F0F7;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cor *{
+    background-color: inherit;
+}
+
+.container{
+    width: 100%;
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 1.25rem 0rem;
+    font-family: "Zalando Sans SemiExpanded", sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.container h1{
+    font-size: var(--font-size-h4);
+    text-align: center;
+}
+
+.container span{
+    font-size: var(--font-size-h6);
+    font-weight: 400;
+    color: #bc75ff;
+    text-shadow: 0.5px 0.5px #2E2E2E;
+}
+
+.container a{
+    text-decoration: none;
+    color: #4B0082;
+}
+
+.navegacao{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+}
+
+.navegacao a{
+    color: #4B0082;
+    font-size: var(--font-size-p);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navegacao a:hover{
+    color: #bc75ff;
+}
+
+.navegacao ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
