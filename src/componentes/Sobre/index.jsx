@@ -13,7 +13,7 @@ import Git from '../../../public/logos-tech/git.png';
 import GitHub from '../../../public/logos-tech/github.png';
 import Postman from '../../../public/logos-tech/postman.png';
 import Trello from '../../../public/logos-tech/trello.png';
-
+ 
 export default function Sobre() {
     return (
         <div id="sobre" className={estilos.cor}>

@@ -10,22 +10,23 @@ export default function Inicio(){
                 <div className={estilos.imagem}>
                     <Image src={Perfil} alt="Foto de perfil" title="Foto Érica Nascimento"/>
                 </div>
-                <div className={estilos.quemsou}>
+                <div>
                     <div className={estilos.apresentacao}>
                         <h1> Érica Nascimento</h1>
                         <h2> Desenvolvedora FullStack & QA </h2>
-                        <p> Olá! Eu sou Érica Nascimento, desenvolvedora Full Stack e QA, formada em Tecnologia em Sistemas de Computação pela UFF.</p>
-                        <p> Tenho paixão por transformar ideias em soluções funcionais, aliando código limpo, usabilidade e qualidade de software.</p>
-                        <p> Minha experiência como Instrutora de Informática fortaleceu minhas habilidades de comunicação e aprendizado contínuo, o que levo comigo em cada novo desafio.</p>
-                        <p> Atualmente, estou em busca de oportunidades na área de desenvolvimento e qualidade, onde possa continuar evoluindo e aplicando meus conhecimentos na prática.</p>
+                        <p> Sou uma profissional em <span className={estilos.destaque}>transição para a área de Desenvolvimento Front-end e Quality Assurance (QA)</span>. Tenho facilidade em aprender novas ferramentas, organização, visão analítica e forte senso de responsabilidade.</p>
+                        <p> Busco criar soluções com qualidade, estratégia e experiência do usuário, aplicando boas práticas de engenharia de software, testes, versionamento e documentação.</p>
+                        <p> Tenho experiência com HTML, CSS, JavaScript, React, além de conhecimentos em versionamento Git, testes exploratórios, critérios de aceitação, criação de casos de teste e validações funcionais.</p>
+                        <p> Meu objetivo é atuar em ambientes que valorizem evolução contínua, colaboração e entrega de valor, unindo código limpo, usabilidade e melhores práticas de qualidade.</p>
                     </div>
                     <div className={estilos.redes}>
-                        <Link href="https://www.linkedin.com/in/%C3%A9rica-nascimento-3a5000334/" target="_blank"> LinkedIn </Link>
-                        <Link href="https://github.com/ericannasc" target="_blank"> GitHub </Link>
-                        <Link href="mailto:ericanasciimento03@gmail.com" target="_blank"> E-mail </Link>
+                        <Link href="https://www.linkedin.com/in/%C3%A9rica-nascimento-3a5000334/" target="_blank" title="LinkedIn"> LinkedIn </Link>
+                        <Link href="https://github.com/ericannasc" target="_blank" title="GitHub"> GitHub </Link>
+                        <Link href="mailto:ericanasciimento03@gmail.com" target="_blank" title="E-mail"> E-mail </Link>
                     </div>
                 </div>
+                
             </section>
         </div>
     );
-}
+} 

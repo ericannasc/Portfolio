@@ -1,71 +1,75 @@
 .cor{
-    background-color: #F2F0F7;
     margin-top: 4rem;
     padding-top: 2rem;
+    background-color: #F2F0F7;
 }
 
 .container{
     width: 100%;
     max-width: 75rem;
     margin: 0 auto;
-    color: #F2F0F7;
     padding: 4rem;
-    font-family: "Roboto", sans-serif;
     display: flex;
     gap: 4rem;
     align-items: center;
     justify-content: center;
-    border-radius: 2.5rem 2.5rem 0rem 0rem;
-    box-shadow: 2px 2px 10px #41076a;
-    background-color: #6A0DAD;
+    font-family: "Roboto", sans-serif;
+    color: #2E2E2E;
 }
 
 .imagem img{
-    border-radius: 50%;
-    width: 20rem;
-    height: 20rem;
-    box-shadow: 3px 3px 10px #000;
+    width: 24rem;
+    height: 24rem;
+    border-radius: 10% 0 0 10%;
+    box-shadow: 4px 4px 8px #0000009e;
 }
 
 .apresentacao h1{
     font-size: var(--font-size-h1);
+    color: #4B0082;
 }
 
 .apresentacao h2{
     font-size: var(--font-size-h4);
     margin-bottom: 2rem;
     font-weight: normal;
-    font-style: italic;
+    background: linear-gradient(90deg, #4B0082, #F2F0F7);
+    color: #FFFFFF;
+    padding: 0.5rem;
+    border-radius: 0 0 0 1rem;
 }
 
 .apresentacao p{
     font-size: var(--font-size-p);
     line-height: 1.5;
     margin-bottom: 0.5rem;
-}   
+}
 
 .redes{
     margin-top: 2rem;
     display: flex;
     gap: 1.5rem;
-    font-size: var(--font-size-p);
-    display: flex;
-    align-items: center;
-    justify-content: center;
 }
 
 .redes a{
     text-decoration: none;
-    color: #F2F0F7;
-    border: 1px solid #F2F0F7;
-    padding: 0.5rem 1rem;
-    border-radius: 0.5rem;
-    transition: 0.3s;
-    font-size: var(--font-size-small);
+    font-size: var(--font-size-p);
+    border: 1px solid #6A0DAD;
+    color: #FFFFFF;
+    padding: 0.5rem 4rem;
+    border-radius: 2rem;
+    font-weight: bold;
+    background: radial-gradient(circle, #9B30FF 0%, #6A0DAD 100%);
+    box-shadow: 2px 2px 4px #000;
 }
 
 .redes a:hover{
-    background-color: #F2F0F7;
-    color: #2b0049;
+    color: #FFFFFF;
+    background: #6A0DAD;
+    transition: background 0.3s ease;
+}
+
+.destaque{
     font-weight: bold;
+    color: #6A0DAD;
 }
